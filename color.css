@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgb(53, 53, 150);
+    padding: 16px;
+    border-radius: 7px;
+}
+.form h1{
+    margin-bottom: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: antiquewhite;
+}
+.form p{
+    margin-bottom: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    color: rgb(206, 207, 209);
+}
+input{
+    padding: 4px;
+    border-color: rgb(53, 6, 6);
+    border-radius: 4px;
+    margin-bottom: 12px;
+    width: 90%;
+}
+
+body{
+    background-color: rgb(58, 58, 92);
+}
+button{
+    padding: 8px;
+    background-color: rgb(132, 168, 132);
+    border: none;
+    border-radius: 8px;
+    color: black;
+}
+button:hover{
+    background-color:  rgb(88, 170, 88);
+    border: none;;
+}
